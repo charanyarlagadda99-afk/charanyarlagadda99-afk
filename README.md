@@ -18,7 +18,7 @@ First-year AI & Data Engineering student (NIAT, 2025–2029) who's shipped 13+ p
 
 # 💫 About Me
 
-First-year AI & Data Engineering student (NIAT, 2025–2029) who's shipped 13+ production-oriented AI systems and integrated 12+ LLMs before finishing year one. I build real-time multilingual voice AI, RAG pipelines, and multi-agent automation — not tutorials, deployed products. Fastest learner in the room: I go from unfamiliar tool to shipped system in days, not weeks. Building toward AI product engineering at the intersection of finance, voice, and agentic systems.
+Second-year AI & Data Engineering student (NIAT, 2025–2029) who's shipped 13+ production-oriented AI systems and integrated 12+ LLMs before finishing year one. I build real-time multilingual voice AI, RAG pipelines, and multi-agent automation — not tutorials, deployed products. Fastest learner in the room: I go from unfamiliar tool to shipped system in days, not weeks. Building toward AI product engineering at the intersection of finance, voice, and agentic systems.
 
 ---
 
