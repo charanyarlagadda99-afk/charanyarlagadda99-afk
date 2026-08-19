@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Y Charan</h1>
 
 <h3 align="center">
-AI & Machine Learning • Multi-Agent Systems • Multilingual Voice AI • Builder
+AI & Data Engineering • Voice AI • RAG • Multi-Agent Systems
 </h3>
 
 <p align="center">
-Building AI systems that solve real problems — from investment agents to voice-first tools for India's MSMEs.
+First-year AI & Data Engineering student (NIAT, 2025–2029) who's shipped 13+ production-oriented AI systems and integrated 12+ LLMs before finishing year one.
 </p>
 
 <p align="center">
@@ -18,17 +18,48 @@ Building AI systems that solve real problems — from investment agents to voice
 
 # 💫 About Me
 
-CS student at NIAT India, competing in **GRIT 2026–27**, a fully sponsored international tech immersion program. I build AI-focused projects with hands-on experience across LLMs, multi-agent systems, vector databases, and voice/multilingual tooling.
+First-year AI & Data Engineering student (NIAT, 2025–2029) who's shipped 13+ production-oriented AI systems and integrated 12+ LLMs before finishing year one. I build real-time multilingual voice AI, RAG pipelines, and multi-agent automation — not tutorials, deployed products. Fastest learner in the room: I go from unfamiliar tool to shipped system in days, not weeks. Building toward AI product engineering at the intersection of finance, voice, and agentic systems.
 
-Core interests: **AI applied to finance**, **multilingual & voice AI**, and building for competitive builder communities and hackathons.
+---
 
-## 🚀 Current Focus
+# 🛠️ Experience
 
-- 🧠 **COUNCIL** — multi-agent AI investment system modeling six investor philosophies (Buffett, Munger, Dalio, Jhunjhunwala, Lynch, Soros), using live NSE/BSE market data
-- 🗣️ **PolyLingua AI** — fully offline multilingual voice assistant supporting Hindi, Tamil, Telugu, Malayalam, Bengali
-- 🏦 **Vyapar Saathi** — vernacular, voice-first AI diagnosing MSME credit-readiness and routing to matching govt schemes (CGTMSE, Udyam, PMEGP, ZED)
-- 🏆 Competing in GRIT 2026–27
-- 📚 Multi-agent architectures, vector DBs, LLM tooling
+- **VAANI — AI Emergency Dispatch System**
+  Multilingual dispatch AI on LiveKit Agents + Deepgram Nova-3 STT + Murf Falcon TTS + Groq/Qwen routing. Real-time distress detection, structured JSON extraction, automated alerts, dispatcher dashboards.
+
+- **PolyLingua AI — Offline Voice Assistant**
+  5 Indian languages, Llama 3 8B + Ollama + Whisper, fully offline. Firebase auth + freemium monetization built in.
+
+- **Semantic Search & RAG Pipeline**
+  Hybrid BM25 + FAISS retrieval with Reciprocal Rank Fusion, Cross-Encoder re-ranking, evaluated on Precision@K/Recall@K/MRR/NDCG.
+
+- **Daily Reels Automater**
+  7-agent CrewAI pipeline — research → script → Stable Diffusion visuals → voiceover → video, fully autonomous, runs daily.
+
+- **Fin Agent**
+  AI financial research system — portfolio tracking, market analysis, LLM-driven investment insights (feeds into COUNCIL, my multi-agent investing system built on 6 investor philosophies).
+
+- **AI Automation Suite**
+  Cross-platform automation (WhatsApp, Telegram, Instagram, LinkedIn, YouTube, email) via n8n/Make/Zapier + Python.
+
+- **Maison du Chrono**
+  Deployed luxury watch e-commerce app, live in production.
+
+---
+
+# 🧠 Domain Expertise & Skills
+
+**AI/GenAI:** RAG, LangChain, FAISS, Whisper, Agentic AI, Multi-agent orchestration, Prompt Engineering, Semantic Search
+
+**LLMs:** GPT-4o, Claude, Gemini, Llama, Groq, DeepSeek, Qwen, Mistral, HuggingFace, OpenRouter
+
+**Engineering:** Python, JavaScript, SQL, React.js, FastAPI, Streamlit, Gradio
+
+**Automation:** n8n, Make, Zapier, REST APIs, Webhooks, Firebase
+
+**Domain focus:** Voice/multilingual AI, AI applied to finance, real-time systems
+
+**Languages:** English, Kannada, Hindi, Telugu, German
 
 ---
 
@@ -51,19 +82,36 @@ Core interests: **AI applied to finance**, **multilingual & voice AI**, and buil
 ### Languages
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### AI / ML
+### Frontend / App
 
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=data:image/svg+xml;base64,&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### Backend / AI Serving
+
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white)
 
-### Data / APIs
+### AI / LLM Infra
 
-![yFinance](https://img.shields.io/badge/yFinance-000000?style=for-the-badge&logo=yahoo&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenAI](https://img.shields.io/badge/GPT--4o-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+### Automation
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
+
+### Databases / Backend Services
+
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase)
 
 ### Tools & IDE
 
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
